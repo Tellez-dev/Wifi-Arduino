@@ -1,0 +1,47 @@
+# Registro del monitor serie del RECEPTOR
+# Origen: primer bloque (secuencias 1 a 6) = texto copiado del monitor serie de Wokwi.
+#         bloques siguientes = transcritos de capturas de pantalla (ver carpeta capturas/).
+# Las capturas se tomaron en momentos distintos; el contador del simulador difiere entre pestañas.
+
+Conectando a Wi-Fi..........................
+IP local: 10.10.0.2
+Conectando a MQTT... OK
+Escuchando: poligran/s7/g7-tanque-m7q2/nivel
+Conectando a MQTT... OK
+Escuchando: poligran/s7/g7-tanque-m7q2/nivel
+RX: TX-b879530a|1|NIVEL_NORMAL
+LED rojo: APAGADO (nivel normal)
+ACK enviado: TX-b879530a|1|NIVEL_NORMAL
+RX: TX-b879530a|2|NIVEL_BAJO
+LED rojo: ENCENDIDO (nivel bajo)
+ACK enviado: TX-b879530a|2|NIVEL_BAJO
+RX: TX-b879530a|3|NIVEL_NORMAL
+LED rojo: APAGADO (nivel normal)
+ACK enviado: TX-b879530a|3|NIVEL_NORMAL
+RX: TX-b879530a|4|NIVEL_BAJO
+LED rojo: ENCENDIDO (nivel bajo)
+ACK enviado: TX-b879530a|4|NIVEL_BAJO
+RX: TX-b879530a|5|NIVEL_NORMAL
+LED rojo: APAGADO (nivel normal)
+ACK enviado: TX-b879530a|5|NIVEL_NORMAL
+RX: TX-b879530a|6|NIVEL_BAJO
+LED rojo: ENCENDIDO (nivel bajo)
+ACK enviado: TX-b879530a|6|NIVEL_BAJO
+
+# --- captura: secuencia 8 ---
+RX: TX-b879530a|8|NIVEL_BAJO
+LED rojo: ENCENDIDO (nivel bajo)
+ACK enviado: TX-b879530a|8|NIVEL_BAJO
+Conectando a MQTT... OK
+Escuchando: poligran/s7/g7-tanque-m7q2/nivel
+Conectando a MQTT... OK
+Escuchando: poligran/s7/g7-tanque-m7q2/nivel
+
+# --- captura: secuencias 10 a 12 (primera línea visible = ACK de la 10) ---
+ACK enviado: TX-b879530a|10|NIVEL_BAJO
+RX: TX-b879530a|11|NIVEL_NORMAL
+LED rojo: APAGADO (nivel normal)
+ACK enviado: TX-b879530a|11|NIVEL_NORMAL
+RX: TX-b879530a|12|NIVEL_BAJO
+LED rojo: ENCENDIDO (nivel bajo)
+ACK enviado: TX-b879530a|12|NIVEL_BAJO

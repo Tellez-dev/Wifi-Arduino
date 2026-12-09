@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "Jhoan Sebastian Tellez Perez",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "sw1", "top": -30, "left": -150, "attrs": {} },
+    { "type": "wokwi-led", "id": "ledV", "top": 130, "left": -130, "attrs": { "color": "green" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 100, "left": -190, "attrs": { "value": "330" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:27", "sw1:2", "green", [] ],
+    [ "esp:GND.1", "sw1:1", "black", [] ],
+    [ "esp:25", "r1:2", "green", [] ],
+    [ "r1:1", "ledV:A", "green", [] ],
+    [ "ledV:C", "esp:GND.1", "black", [] ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,41 @@
+# Registro del monitor serie del EMISOR (sesión TX-b879530a)
+# Origen: secuencias 1 a 6 = texto copiado del monitor serie de Wokwi.
+#         secuencias 7 a 12 = transcritas de capturas de pantalla (ver carpeta capturas/).
+# Las líneas entre la secuencia 8 y CONFIRMADO 9 no aparecen en las capturas.
+
+Conectando a Wi-Fi.........................................
+Reintentando, estado=0
+...........
+IP local: 10.10.0.2
+Sesion: TX-b879530a
+Conectando a MQTT... OK
+Escuchando: poligran/s7/g7-tanque-m7q2/recibos
+TX: TX-b879530a|1|NIVEL_NORMAL
+CONFIRMADO por receptor: TX-b879530a|1|NIVEL_NORMAL
+TX: TX-b879530a|2|NIVEL_BAJO
+CONFIRMADO por receptor: TX-b879530a|2|NIVEL_BAJO
+TX: TX-b879530a|3|NIVEL_NORMAL
+TX: TX-b879530a|4|NIVEL_BAJO
+Sin confirmacion a los 5 s
+TX: TX-b879530a|5|NIVEL_NORMAL
+TX: TX-b879530a|6|NIVEL_BAJO
+Confirmacion ignorada (no coincide con el ultimo evento): TX-b879530a|3|NIVEL_NORMAL
+Confirmacion ignorada (no coincide con el ultimo evento): TX-b879530a|4|NIVEL_BAJO
+Confirmacion ignorada (no coincide con el ultimo evento): TX-b879530a|5|NIVEL_NORMAL
+CONFIRMADO por receptor: TX-b879530a|6|NIVEL_BAJO
+Conectando a MQTT... OK
+Escuchando: poligran/s7/g7-tanque-m7q2/recibos
+TX: TX-b879530a|7|NIVEL_NORMAL
+Sin confirmacion a los 5 s
+TX: TX-b879530a|8|NIVEL_BAJO
+Sin confirmacion a los 5 s
+Conectando a MQTT... OK
+Escuchando: poligran/s7/g7-tanque-m7q2/recibos
+[... líneas no visibles en las capturas ...]
+CONFIRMADO por receptor: TX-b879530a|9|NIVEL_NORMAL
+TX: TX-b879530a|10|NIVEL_BAJO
+CONFIRMADO por receptor: TX-b879530a|10|NIVEL_BAJO
+TX: TX-b879530a|11|NIVEL_NORMAL
+CONFIRMADO por receptor: TX-b879530a|11|NIVEL_NORMAL
+TX: TX-b879530a|12|NIVEL_BAJO
+CONFIRMADO por receptor: TX-b879530a|12|NIVEL_BAJO
